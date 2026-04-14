@@ -40,6 +40,6 @@
 
 ###
 
-<h4 align="left">🔥   My Stats :<br><br>- IT Student 💻<br> - Python Developer 🐍 (Beginner)<br> -  Exploring Data Structures 📊, - Algorithms ⚙️ & Data Analytics 📈<br> - Passionate about Learning 🚀</h4>
+<h2 align="left">🔥   My Stats :</h2> <br><br> <h4>- IT Student 💻<br> - Python Developer 🐍 (Beginner)<br> -  Exploring Data Structures 📊, - Algorithms ⚙️ & Data Analytics 📈<br> - Passionate about Learning 🚀</h4>
 
 ###
